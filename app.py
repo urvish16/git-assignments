@@ -24,5 +24,32 @@ def index():
     return render_template("index.html")
 
 
+@app.route("/todo")
+def todo():
+    return render_template("todo.html")
+
+
+@app.route("/submittodoitem", methods=["POST"])
+def submit_todo_item():
+    try:
+        item_name        = request.form.get("itemName")
+        item_description = request.form.get("itemDescription")
+
+        todo = {
+            "itemName":        item_name,
+            "itemDescription": item_description
+        }
+
+        db = get_db()
+        db["todos"].insert_one(todo)
+
+        return redirect(url_for("index"))
+
+    except PyMongoError as e:
+        return jsonify({"error": str(e)}), 500
+    except Exception as e:
+        return jsonify({"error": str(e)}), 500
+
+
 if __name__ == "__main__":
     app.run(debug=True)
