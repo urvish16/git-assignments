@@ -1,6 +1,7 @@
 [
-  { "id": 1, "item": "Buy groceries", "description": "Milk, Eggs, Bread" },
-  { "id": 2, "item": "Read book",     "description": "Complete 2 chapters" },
-  { "id": 3, "item": "Exercise",      "description": "30 minutes jogging"  },
-  { "id": 4, "item": "Study Flask",   "description": "Build REST APIs"     }
+  { "id": 1, "item": "Buy groceries",   "description": "Milk, Eggs, Bread, Butter" },
+  { "id": 2, "item": "Read book",        "description": "Complete 5 chapters"       },
+  { "id": 3, "item": "Exercise",         "description": "45 minutes jogging"        },
+  { "id": 4, "item": "Learn Git",        "description": "Practice branching"        },
+  { "id": 5, "item": "Cook dinner",      "description": "Try a new recipe"          }
 ]
