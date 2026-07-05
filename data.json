@@ -1,0 +1,5 @@
+[
+  { "id": 1, "item": "Buy groceries", "description": "Milk, Eggs, Bread" },
+  { "id": 2, "item": "Read book",     "description": "Complete 2 chapters" },
+  { "id": 3, "item": "Exercise",      "description": "30 minutes jogging"  }
+]
