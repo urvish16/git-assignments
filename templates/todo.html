@@ -24,6 +24,9 @@
 <body>
     <h2>Add To-Do Item</h2>
     <form action="/submittodoitem" method="POST">
+        <label for="itemId">Item ID</label>
+        <input type="number" id="itemId" name="itemId" placeholder="Enter item ID" required>
+
         <label for="itemName">Item Name</label>
         <input type="text" id="itemName" name="itemName" placeholder="Enter item name" required>
 
